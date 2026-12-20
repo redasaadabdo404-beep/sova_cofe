@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100e">
+    <meta name="description" content="SOVA CAFE — قهوتك المفضلة في مكانك المفضل.">
+    <title>SOVA CAFE | Your moment. Your taste.</title>
+    <link rel="icon" href="./assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script defer src="./config.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow-top" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#" data-screen="home" aria-label="SOVA CAFE - الرئيسية">
+        <span class="brand-mark">S</span>
+        <span class="brand-copy"><strong>SOVA</strong><small>CAFE &amp; LOUNGE</small></span>
+      </a>
+      <p class="header-tagline">YOUR MOMENT. YOUR TASTE.</p>
+      <div class="header-actions">
+        <button class="header-link" type="button" data-screen="orders">طلباتي</button>
+        <button class="header-cart" type="button" data-screen="cart">السلة <span id="cart-count">0</span></button>
+      </div>
+    </header>
+
+    <main id="app" class="main-shell" aria-live="polite">
+      <div class="loading-state"><span class="spinner"></span><p>نحضّر لك تجربة SOVA...</p></div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button type="button" data-screen="home"><span>⌂</span><small>الرئيسية</small></button>
+      <button type="button" data-screen="orders"><span>▤</span><small>طلباتي</small></button>
+      <button type="button" data-screen="cart"><span>▣</span><small>السلة <b id="nav-cart-count">0</b></small></button>
+      <button type="button" data-screen="cashier"><span>▥</span><small>الكاشير</small></button>
+    </nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <audio id="order-bell" src="./assets/sova_bell.wav" preload="auto"></audio>
+  </body>
+</html>
